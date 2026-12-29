@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilution Round Modeler: free agent skill | Startup Finance Skills</title>
+<meta name="description" content="Models a priced equity round step by step: pre-money and post-money valuation, price per share, new shares issued, the option pool increase and who it...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/startup-finance-skills/skill/dilution-round-modeler/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Startup Finance Skills">
+<meta property="og:title" content="Dilution Round Modeler: free agent skill | Startup Finance Skills">
+<meta property="og:description" content="Models a priced equity round step by step: pre-money and post-money valuation, price per share, new shares issued, the option pool increase and who it dilutes, SAFE conversion and the...">
+<meta property="og:url" content="https://asimcreative.github.io/startup-finance-skills/skill/dilution-round-modeler/">
+<meta property="og:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Startup Finance Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d3b2f'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/startup-finance-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Dilution Round Modeler","name":"Dilution Round Modeler","description":"Models a priced equity round step by step: pre-money and post-money valuation, price per share, new shares issued, the option pool increase and who it dilutes, SAFE conversion and the before-and-after cap table. Use when a founder asks \"how much dilution will this round cause\", \"pre-money vs post-money\", \"what is the price per share\", \"option pool shuffle\", \"how much will I own after the seed\", or compares term sheets by ownership.","url":"https://asimcreative.github.io/startup-finance-skills/skill/dilution-round-modeler/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"dilution round modeler, startup, startup-finance, founders, runway, burn-rate","isPartOf":{"@type":"CreativeWork","name":"Startup Finance Skills","url":"https://asimcreative.github.io/startup-finance-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/startup-finance-skills/skill/dilution-round-modeler/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startup Finance Skills","item":"https://asimcreative.github.io/startup-finance-skills/"},{"@type":"ListItem","position":2,"name":"Dilution Round Modeler","item":"https://asimcreative.github.io/startup-finance-skills/skill/dilution-round-modeler/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Startup Finance Skills</a> / Dilution Round Modeler</nav>
+<h1>Dilution Round Modeler</h1>
+<p>Models a priced equity round step by step: pre-money and post-money valuation, price per share, new shares issued, the option pool increase and who it dilutes, SAFE conversion and the before-and-after cap table. Use when a founder asks &quot;how much dilution will this round cause&quot;, &quot;pre-money vs post-money&quot;, &quot;what is the price per share&quot;, &quot;option pool shuffle&quot;, &quot;how much will I own after the seed&quot;, or compares term sheets by ownership.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/startup-finance-skills/blob/main/skills/dilution-round-modeler/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and planning. They are not financial, legal, tax or investment advice. Rules on equity, employment, tax and securities differ by country and change over time; check official sources and confirm important decisions with a qualified lawyer, accountant or tax adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>Every priced round answers the same arithmetic: how many new shares are created, at what price, and what share of the company each holder has afterwards. The confusing parts are where the option pool increase sits and how earlier SAFEs or notes convert, because both change the founders' ownership more than the headline valuation suggests. This skill walks through the model in a fixed order and shows the before-and-after table. It is a planning tool; the binding numbers come from the signed documents and the lawyers' closing cap table.</p>
+<h2 id="inputs">Inputs</h2>
+<ul><li>The current fully diluted cap table, with share counts (see the cap table builder).</li><li>Pre-money valuation offered, and whether it is defined to include the new option pool, any SAFE or note conversion, or both. The term sheet should say; if it is unclear, the founder should ask the investor or their lawyer.</li><li>New money: the total investment and how much from each investor.</li><li>The target option pool after the round, as a percent of post-money fully diluted shares.</li><li>All SAFEs and notes with their terms.</li></ul>
+<h2 id="core-arithmetic">Core arithmetic</h2>
+<pre><code class="language-text">post-money valuation = pre-money valuation + new money
+price per share      = pre-money valuation / pre-money fully diluted shares
+new investor shares  = new money / price per share
+investor ownership   = new money / post-money valuation</code></pre>
+<p>The last line is a quick check: when the pool and conversions are inside the pre-money, new investors own exactly new money divided by post-money.</p>
+<h2 id="the-option-pool-shuffle">The option pool shuffle</h2>
+<p>Investors often ask for the pool to be topped up before the round, inside the pre-money. That means the new pool shares count in the pre-money share total, which lowers the price per share. The cost of the new pool then falls on existing holders, not on the new investors.</p>
+<p>Solve it like this, for a pool that must be a target percent of post-money shares:</p>
+<pre><code class="language-text">let S  = existing fully diluted shares (including the existing unallocated pool)
+let P  = existing unallocated pool shares
+let t  = target pool % of post-money
+let f  = new investor ownership % = new money / post-money
+post-money shares     T = S + pool_increase + investor_shares
+target pool shares    = t x T
+pool_increase         = t x T - P
+investor_shares       = f x T
+so T = (S - P) + t x T + f x T   which gives   T = (S - P) / (1 - t - f)</code></pre>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical round, no SAFEs. Existing fully diluted shares 10,000,000, of which 400,000 is unallocated pool. Pre-money 8,000,000. New money 2,000,000, so post-money 10,000,000 and the investor gets 20%. The investor wants a 10% unallocated pool after the round, inside the pre-money.</p>
+<pre><code class="language-text">S - P            = 9,600,000
+1 - t - f        = 1 - 0.10 - 0.20 = 0.70
+T (post shares)  = 9,600,000 / 0.70  = 13,714,286
+pool after       = 10% x T           = 1,371,429   (increase 971,429)
+investor shares  = 20% x T           = 2,742,857
+price per share  = 2,000,000 / 2,742,857 = 0.7292
+check pre-money  = (T - investor shares) x price = 10,971,429 x 0.7292 = about 8,000,000</code></pre>
+<p>The founders' 8,000,000 common shares were 80% before the round. After it, they are 8,000,000 / 13,714,286 = 58.3%. If the same pool increase were added after the money (post-money), the founders would keep more. Show both versions so the founder sees what the pool term costs them, and let them raise it in negotiation if they choose.</p>
+<p>Round the share counts to whole shares and recheck. Rounding usually moves the price per share in the fourth decimal; the lawyers' closing documents set the final rounding rules.</p>
+<h2 id="safes-and-notes-in-the-same-round">SAFEs and notes in the same round</h2>
+<p>SAFEs and notes usually convert at this round, at a price set by their cap or discount. Convert them before calculating the final table. If the term sheet puts their conversion inside the pre-money, their new shares also dilute existing holders only. Use the SAFE conversion calculator for each instrument, then include the resulting shares in the pre-money share count and solve again. When conversion and the pool depend on each other, solve in a loop until the share counts stop changing, or set the equations up together in the spreadsheet.</p>
+<h2 id="before-and-after-table">Before and after table</h2>
+<pre><code class="language-text">holder          shares before  % before   shares after  % after
+founders        8,000,000      80.0%      8,000,000     58.3%
+employees       1,600,000      16.0%      1,600,000     11.7%
+pool            400,000         4.0%      1,371,429     10.0%
+new investor    0               0.0%      2,742,857     20.0%
+total           10,000,000     100%       13,714,286    100%</code></pre>
+<p>In this example, &quot;employees&quot; is granted options. Check that columns add to 100% and that the investor's percent equals new money divided by post-money.</p>
+<h2 id="comparing-offers">Comparing offers</h2>
+<p>When the founder has more than one term sheet, compare the founders' fully diluted ownership after the round, not the headline valuation. A higher pre-money with a larger pool inside it can leave founders with less than a lower pre-money with a smaller pool. Also list the non-price terms (liquidation preference, board seats, protective provisions) next to each, since they matter as much as ownership. The term sheet explainer covers those.</p>
+<h2 id="what-to-deliver">What to deliver</h2>
+<p>The before-and-after table, the price per share, the pool calculation, the ownership of each group, and a note of every assumption about what sits inside the pre-money. Tell the founder this is an estimate for decisions, and that their lawyer and the investor's lawyer will produce the closing cap table.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/startup-finance-skills --skill dilution-round-modeler</code></pre><p>Or copy the <code>skills/dilution-round-modeler</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inputs">Inputs</a></li><li><a href="#core-arithmetic">Core arithmetic</a></li><li><a href="#the-option-pool-shuffle">The option pool shuffle</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#safes-and-notes-in-the-same-round">SAFEs and notes in the same round</a></li><li><a href="#before-and-after-table">Before and after table</a></li><li><a href="#comparing-offers">Comparing offers</a></li><li><a href="#what-to-deliver">What to deliver</a></li></ul></div>
+<div class="box"><h2>More Startup Finance Skills</h2><ul><li><a href="../board-finance-pack/">Board Finance Pack</a></li><li><a href="../burn-rate-breakdown/">Burn Rate Breakdown</a></li><li><a href="../cap-table-builder/">Cap Table Builder</a></li><li><a href="../cash-forecast-13-week/">13-Week Cash Forecast</a></li><li><a href="../due-diligence-data-room/">Due Diligence Data Room</a></li><li><a href="../fundraising-amount-planner/">Fundraising Amount Planner</a></li><li><a href="../investor-update-writer/">Investor Update Writer</a></li><li><a href="../operating-budget-builder/">Operating Budget Builder</a></li><li><a href="../option-pool-sizing/">Option Pool Sizing</a></li><li><a href="../pitch-deck-financials/">Pitch Deck Financials</a></li><li><a href="../runway-calculator/">Runway Calculator</a></li><li><a href="../runway-extension-plan/">Runway Extension Plan</a></li><li><a href="../saas-metrics-definitions/">SaaS Metrics Definitions</a></li><li><a href="../safe-conversion-calculator/">SAFE Conversion Calculator</a></li><li><a href="../term-sheet-explainer/">Term Sheet Explainer</a></li><li><a href="../unit-economics-check/">Unit Economics Check</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

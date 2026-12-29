@@ -1,0 +1,16 @@
+{
+  "name": "startup-finance-skills",
+  "description": "Founders who need a true runway date, clean metrics, a cap table that adds up and a raise they can explain. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "startup-finance-skills",
+      "source": "./",
+      "description": "Founders who need a true runway date, clean metrics, a cap table that adds up and a raise they can explain. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}

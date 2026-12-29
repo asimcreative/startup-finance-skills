@@ -1,0 +1,22 @@
+{
+  "name": "startup-finance-skills",
+  "version": "1.0.0",
+  "description": "Founders who need a true runway date, clean metrics, a cap table that adds up and a raise they can explain. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/startup-finance-skills/",
+  "repository": "https://github.com/asimcreative/startup-finance-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "startup",
+    "startup-finance",
+    "founders"
+  ]
+}

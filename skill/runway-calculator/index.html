@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runway Calculator: free agent skill | Startup Finance Skills</title>
+<meta name="description" content="Works out how many months of cash a startup has left from real bank balances and a month-by-month burn, not one average, and finds the date cash hits the...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/startup-finance-skills/skill/runway-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Startup Finance Skills">
+<meta property="og:title" content="Runway Calculator: free agent skill | Startup Finance Skills">
+<meta property="og:description" content="Works out how many months of cash a startup has left from real bank balances and a month-by-month burn, not one average, and finds the date cash hits the minimum the founder will accept. Use when a...">
+<meta property="og:url" content="https://asimcreative.github.io/startup-finance-skills/skill/runway-calculator/">
+<meta property="og:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Startup Finance Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d3b2f'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/startup-finance-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Runway Calculator","name":"Runway Calculator","description":"Works out how many months of cash a startup has left from real bank balances and a month-by-month burn, not one average, and finds the date cash hits the minimum the founder will accept. Use when a founder asks \"how much runway do we have\", \"when do we run out of money\", \"months of cash left\", \"are we default alive\", or wants runway before a hire, a price change or a fundraise.","url":"https://asimcreative.github.io/startup-finance-skills/skill/runway-calculator/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"runway calculator, startup, startup-finance, founders, runway, burn-rate","isPartOf":{"@type":"CreativeWork","name":"Startup Finance Skills","url":"https://asimcreative.github.io/startup-finance-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/startup-finance-skills/skill/runway-calculator/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startup Finance Skills","item":"https://asimcreative.github.io/startup-finance-skills/"},{"@type":"ListItem","position":2,"name":"Runway Calculator","item":"https://asimcreative.github.io/startup-finance-skills/skill/runway-calculator/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Startup Finance Skills</a> / Runway Calculator</nav>
+<h1>Runway Calculator</h1>
+<p>Works out how many months of cash a startup has left from real bank balances and a month-by-month burn, not one average, and finds the date cash hits the minimum the founder will accept. Use when a founder asks &quot;how much runway do we have&quot;, &quot;when do we run out of money&quot;, &quot;months of cash left&quot;, &quot;are we default alive&quot;, or wants runway before a hire, a price change or a fundraise.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/startup-finance-skills/blob/main/skills/runway-calculator/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and planning. They are not financial, legal, tax or investment advice. Rules on equity, employment, tax and securities differ by country and change over time; check official sources and confirm important decisions with a qualified lawyer, accountant or tax adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>Runway is the number of months until the company's cash falls below the level it needs to keep operating. Founders often get it wrong in two ways: they divide cash by last month's burn, which hides growth in costs, or they count money that is promised but not in the bank. This skill builds runway month by month from cash that is actually available, and states the date in plain words. The agent calculates and explains. It does not move money or change any account.</p>
+<h2 id="what-to-collect-before-any-arithmetic">What to collect before any arithmetic</h2>
+<ul><li>Cash in every bank and payment account today, by currency. Ask for statement balances, not the accounting software figure, unless the books are reconciled to this month.</li><li>Money that is restricted or not really yours: customer deposits you must refund, a loan covenant minimum balance, tax collected for the government, payroll already approved but not yet paid.</li><li>The last three to six months of actual cash out and cash in, by month. Bank exports are fine.</li><li>Known changes ahead: hires with start dates, rent changes, annual software renewals, a loan repayment, a tax payment, a contract that ends.</li><li>Revenue the founder expects, split into contracted (signed, with payment dates) and hoped for.</li><li>The cash floor: the lowest balance the founder is willing to reach. Many founders pick a floor that covers payroll and a few weeks of bills, plus the time a fundraise or wind-down takes. Let the founder choose it.</li></ul>
+<p>If any of these are missing, say which result is affected instead of guessing.</p>
+<h2 id="two-runway-numbers-always">Two runway numbers, always</h2>
+<p>Give both. The gap between them is the most useful thing in the answer.</p>
+<pre><code class="language-text">available_cash   = bank cash - restricted cash
+simple_runway    = available_cash / average net burn of the last 3 months
+
+month-by-month:
+  opening_cash(m+1) = opening_cash(m) + cash_in(m) - cash_out(m)
+  runway_end        = first month where opening_cash &lt; cash_floor</code></pre>
+<p>The simple number is what people quote. The month-by-month number is the one to plan with, because it includes the hire starting in month 3, the annual renewal in month 7 and the revenue that is contracted but not yet paid.</p>
+<h2 id="base-case-and-a-cautious-case">Base case and a cautious case</h2>
+<p>Run the month-by-month view twice.</p>
+<ol><li><strong>Base case.</strong> Contracted revenue only, collected on the real payment terms (a customer on 60-day terms pays two months after invoicing). All planned costs on their planned dates.</li><li><strong>Cautious case.</strong> The founder picks the stress: collections slip by a month, the biggest customer leaves, a planned raise closes three months later than hoped. Hoped-for revenue stays at zero in both cases unless the founder asks to add a third, optimistic case, and that case is labelled as such.</li></ol>
+<p>Never put the proceeds of a fundraise in the base case until the money is in the bank. A signed term sheet is not cash.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>The figures are invented to show the method.</p>
+<p>Available cash is 600,000 after setting aside 40,000 of customer prepayments that are refundable. Net burn for the last three months was 45,000, 50,000 and 55,000, so the simple runway is 600,000 / 50,000 = 12 months.</p>
+<p>Now month by month. Two engineers start in month 2 at a combined fully loaded cost of 22,000 a month. An annual software bill of 30,000 falls in month 6. Contracted revenue adds 5,000 a month from month 4. Starting burn is 55,000.</p>
+<pre><code class="language-text">month  cash_out  cash_in  closing_cash
+1      55,000    0        545,000
+2      77,000    0        468,000
+3      77,000    0        391,000
+4      77,000    5,000    319,000
+5      77,000    5,000    247,000
+6      107,000   5,000    145,000
+7      77,000    5,000    73,000
+8      77,000    5,000    1,000</code></pre>
+<p>With a floor of 150,000, the company crosses it during month 6, not month 12. That is the date to tell the founder. Show the table, then say it in a sentence: &quot;At current plans, cash drops below your 150,000 floor in month 6, about half the simple estimate.&quot;</p>
+<h2 id="default-alive-or-default-dead">Default alive or default dead</h2>
+<p>A company is &quot;default alive&quot; if, at its current costs and revenue growth, it reaches profitability before cash runs out, without raising more. To test it, extend the month-by-month table with the founder's own revenue growth rate, and see whether monthly cash in passes monthly cash out before cash hits the floor. Use the growth the company has actually shown over recent months, not a target. If the answer depends on growth the company has never achieved, say so plainly.</p>
+<h2 id="traps-to-check-every-time">Traps to check every time</h2>
+<ul><li>Counting accounts receivable as cash. Overdue invoices from struggling customers may never arrive.</li><li>Forgetting payments that are not monthly: annual subscriptions, insurance, audit fees, tax instalments, bonuses.</li><li>Mixing currencies at an old exchange rate. If costs are in one currency and cash in another, ask which rate to use and show how runway moves if the rate shifts.</li><li>Leaving out the time a raise takes. If a fundraise is the plan, the founder needs to start it while there are still enough months left to finish it, and the length of that process varies widely. Ask the founder how long they expect, and plan to start earlier than that.</li><li>Treating a credit line as runway. A bank can reduce or withdraw a facility; read the agreement and show runway with and without it.</li><li>Using accounting profit instead of cash. Depreciation, accruals and deferred revenue change profit but not the bank balance.</li></ul>
+<h2 id="how-to-present-the-result">How to present the result</h2>
+<p>Lead with the month-by-month runway end date and the cash floor it uses. Then the simple runway for comparison, the base and cautious tables, and the two or three items that move the date most. Finish with the questions the founder should answer next, such as which planned costs could move and when fundraising has to start. If the founder will share the number with investors or a board, suggest they have their accountant check the opening balances first.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/startup-finance-skills --skill runway-calculator</code></pre><p>Or copy the <code>skills/runway-calculator</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-to-collect-before-any-arithmetic">What to collect before any arithmetic</a></li><li><a href="#two-runway-numbers-always">Two runway numbers, always</a></li><li><a href="#base-case-and-a-cautious-case">Base case and a cautious case</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#default-alive-or-default-dead">Default alive or default dead</a></li><li><a href="#traps-to-check-every-time">Traps to check every time</a></li><li><a href="#how-to-present-the-result">How to present the result</a></li></ul></div>
+<div class="box"><h2>More Startup Finance Skills</h2><ul><li><a href="../board-finance-pack/">Board Finance Pack</a></li><li><a href="../burn-rate-breakdown/">Burn Rate Breakdown</a></li><li><a href="../cap-table-builder/">Cap Table Builder</a></li><li><a href="../cash-forecast-13-week/">13-Week Cash Forecast</a></li><li><a href="../dilution-round-modeler/">Dilution Round Modeler</a></li><li><a href="../due-diligence-data-room/">Due Diligence Data Room</a></li><li><a href="../fundraising-amount-planner/">Fundraising Amount Planner</a></li><li><a href="../investor-update-writer/">Investor Update Writer</a></li><li><a href="../operating-budget-builder/">Operating Budget Builder</a></li><li><a href="../option-pool-sizing/">Option Pool Sizing</a></li><li><a href="../pitch-deck-financials/">Pitch Deck Financials</a></li><li><a href="../runway-extension-plan/">Runway Extension Plan</a></li><li><a href="../saas-metrics-definitions/">SaaS Metrics Definitions</a></li><li><a href="../safe-conversion-calculator/">SAFE Conversion Calculator</a></li><li><a href="../term-sheet-explainer/">Term Sheet Explainer</a></li><li><a href="../unit-economics-check/">Unit Economics Check</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

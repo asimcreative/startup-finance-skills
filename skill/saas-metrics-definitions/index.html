@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaaS Metrics Definitions: free agent skill | Startup Finance Skills</title>
+<meta name="description" content="Sets clear, written definitions for subscription metrics (MRR, ARR, logo churn, revenue churn, net revenue retention, gross revenue retention, burn multiple)...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/startup-finance-skills/skill/saas-metrics-definitions/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Startup Finance Skills">
+<meta property="og:title" content="SaaS Metrics Definitions: free agent skill | Startup Finance Skills">
+<meta property="og:description" content="Sets clear, written definitions for subscription metrics (MRR, ARR, logo churn, revenue churn, net revenue retention, gross revenue retention, burn multiple) and calculates them from a customer list...">
+<meta property="og:url" content="https://asimcreative.github.io/startup-finance-skills/skill/saas-metrics-definitions/">
+<meta property="og:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Startup Finance Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d3b2f'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/startup-finance-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"SaaS Metrics Definitions","name":"SaaS Metrics Definitions","description":"Sets clear, written definitions for subscription metrics (MRR, ARR, logo churn, revenue churn, net revenue retention, gross revenue retention, burn multiple) and calculates them from a customer list so the same number comes out every month. Use when a founder asks \"how do I calculate MRR\", \"what is net revenue retention\", \"ARR vs revenue\", \"churn rate formula\", or when two reports show different numbers for the same metric.","url":"https://asimcreative.github.io/startup-finance-skills/skill/saas-metrics-definitions/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"saas metrics definitions, startup, startup-finance, founders, runway, burn-rate","isPartOf":{"@type":"CreativeWork","name":"Startup Finance Skills","url":"https://asimcreative.github.io/startup-finance-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/startup-finance-skills/skill/saas-metrics-definitions/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startup Finance Skills","item":"https://asimcreative.github.io/startup-finance-skills/"},{"@type":"ListItem","position":2,"name":"SaaS Metrics Definitions","item":"https://asimcreative.github.io/startup-finance-skills/skill/saas-metrics-definitions/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Startup Finance Skills</a> / SaaS Metrics Definitions</nav>
+<h1>SaaS Metrics Definitions</h1>
+<p>Sets clear, written definitions for subscription metrics (MRR, ARR, logo churn, revenue churn, net revenue retention, gross revenue retention, burn multiple) and calculates them from a customer list so the same number comes out every month. Use when a founder asks &quot;how do I calculate MRR&quot;, &quot;what is net revenue retention&quot;, &quot;ARR vs revenue&quot;, &quot;churn rate formula&quot;, or when two reports show different numbers for the same metric.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/startup-finance-skills/blob/main/skills/saas-metrics-definitions/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and planning. They are not financial, legal, tax or investment advice. Rules on equity, employment, tax and securities differ by country and change over time; check official sources and confirm important decisions with a qualified lawyer, accountant or tax adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>Subscription metrics only help if everyone means the same thing by them. Teams often count trials, one-off fees or annual prepayments in different ways, then wonder why the dashboard, the investor update and the accountant disagree. This skill writes a short metrics glossary for the company, then calculates each metric from a customer-level list using that glossary. Once the founder agrees the definitions, they stay fixed, and any later change is noted with its date.</p>
+<h2 id="start-from-a-customer-level-table">Start from a customer-level table</h2>
+<p>Ask for one row per customer per month, with the recurring amount billed or contracted for that month, normalised to a monthly figure. From this one table every metric below can be calculated and re-checked.</p>
+<pre><code class="language-text">customer_id  month    mrr
+c001         2026-01  500
+c001         2026-02  500
+c002         2026-01  1,200
+c002         2026-02  0
+c003         2026-02  300</code></pre>
+<p>Normalise annual contracts by dividing by 12. Leave out one-off fees (setup, services, hardware) and usage overages unless the founder decides to count a stable minimum commitment. Write that decision down.</p>
+<h2 id="the-glossary">The glossary</h2>
+<pre><code class="language-text">MRR            sum of monthly recurring revenue from paying customers at month end
+ARR            MRR x 12 (a run rate, not revenue earned in a year)
+new MRR        MRR from customers who were not paying last month
+expansion MRR  increases from customers who paid last month
+contraction    decreases from customers who still pay
+churned MRR    MRR from customers who paid last month and pay nothing now
+net new MRR    new + expansion - contraction - churned
+logo churn %   customers lost in month / customers at start of month
+gross revenue retention (GRR)  (start MRR - contraction - churned) / start MRR
+net revenue retention (NRR)    (start MRR + expansion - contraction - churned) / start MRR</code></pre>
+<p>GRR can never be above 100%. NRR can, when existing customers grow more than others leave. For NRR and GRR, measure only customers who were paying at the start; new customers never count in them.</p>
+<p>Many companies report NRR over twelve months: take the customers paying a year ago and compare their MRR today with their MRR then. Say which window you use.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical month. Start MRR 40,000 from 100 customers. During the month: 6 new customers add 3,000, upgrades add 2,000, downgrades remove 800, 4 customers leave with 1,200 of MRR.</p>
+<pre><code class="language-text">end MRR      = 40,000 + 3,000 + 2,000 - 800 - 1,200 = 43,000
+net new MRR  = 3,000
+logo churn   = 4 / 100 = 4.0%
+GRR (month)  = (40,000 - 800 - 1,200) / 40,000 = 95.0%
+NRR (month)  = (40,000 + 2,000 - 800 - 1,200) / 40,000 = 100.0%
+ARR          = 43,000 x 12 = 516,000</code></pre>
+<h2 id="efficiency-metrics-defined-carefully">Efficiency metrics, defined carefully</h2>
+<ul><li><strong>Burn multiple</strong> = net burn in a period / net new ARR in the same period. It says how much cash was spent to add each unit of recurring revenue. Lower is better. It is meaningless when net new ARR is zero or negative; report that case in words.</li><li><strong>CAC payback</strong> is covered in detail by the unit economics review; keep its definition consistent with that work.</li><li><strong>Rule of 40</strong> adds revenue growth percent and profit margin percent. Mention it only if the founder's investors use it, and state which growth period and which margin you used.</li></ul>
+<p>Investors and benchmark reports use bands for these metrics, and the bands change with the market. Do not quote thresholds from memory. If the founder wants a comparison, ask for the source they trust and cite it.</p>
+<h2 id="where-numbers-usually-diverge">Where numbers usually diverge</h2>
+<ul><li>ARR reported as total annual contract value, including services. Keep ARR to recurring revenue.</li><li>Customers who have stopped paying but have not been marked as churned. Decide the rule: churned at contract end, at cancellation notice, or after a set number of days unpaid.</li><li>Discounts: use the amount actually billed, not the list price.</li><li>Pauses and free months: count as zero MRR in that month, and decide whether a return is new or reactivation MRR.</li><li>Currency: convert at one stated rate per month, and note that rate changes move MRR without any customer change.</li><li>Accounting revenue differs from MRR because revenue is recognised over time and includes non-recurring items. Do not reconcile them line by line; explain the difference.</li></ul>
+<h2 id="deliverables">Deliverables</h2>
+<p>A one-page glossary with each definition and the date it was agreed, a month-by-month table of the metrics, the MRR bridge (start, new, expansion, contraction, churn, end) for each month, and notes on any month where a definition changed. Ask the founder to approve the glossary before the numbers are shared with anyone outside the company.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/startup-finance-skills --skill saas-metrics-definitions</code></pre><p>Or copy the <code>skills/saas-metrics-definitions</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#start-from-a-customer-level-table">Start from a customer-level table</a></li><li><a href="#the-glossary">The glossary</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#efficiency-metrics-defined-carefully">Efficiency metrics, defined carefully</a></li><li><a href="#where-numbers-usually-diverge">Where numbers usually diverge</a></li><li><a href="#deliverables">Deliverables</a></li></ul></div>
+<div class="box"><h2>More Startup Finance Skills</h2><ul><li><a href="../board-finance-pack/">Board Finance Pack</a></li><li><a href="../burn-rate-breakdown/">Burn Rate Breakdown</a></li><li><a href="../cap-table-builder/">Cap Table Builder</a></li><li><a href="../cash-forecast-13-week/">13-Week Cash Forecast</a></li><li><a href="../dilution-round-modeler/">Dilution Round Modeler</a></li><li><a href="../due-diligence-data-room/">Due Diligence Data Room</a></li><li><a href="../fundraising-amount-planner/">Fundraising Amount Planner</a></li><li><a href="../investor-update-writer/">Investor Update Writer</a></li><li><a href="../operating-budget-builder/">Operating Budget Builder</a></li><li><a href="../option-pool-sizing/">Option Pool Sizing</a></li><li><a href="../pitch-deck-financials/">Pitch Deck Financials</a></li><li><a href="../runway-calculator/">Runway Calculator</a></li><li><a href="../runway-extension-plan/">Runway Extension Plan</a></li><li><a href="../safe-conversion-calculator/">SAFE Conversion Calculator</a></li><li><a href="../term-sheet-explainer/">Term Sheet Explainer</a></li><li><a href="../unit-economics-check/">Unit Economics Check</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cap Table Builder: free agent skill | Startup Finance Skills</title>
+<meta name="description" content="Builds or cleans up a startup capitalisation table from the company's legal documents, showing every holder, share class, option, SAFE and note on a basic...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/startup-finance-skills/skill/cap-table-builder/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Startup Finance Skills">
+<meta property="og:title" content="Cap Table Builder: free agent skill | Startup Finance Skills">
+<meta property="og:description" content="Builds or cleans up a startup capitalisation table from the company's legal documents, showing every holder, share class, option, SAFE and note on a basic and a fully diluted basis, and reconciles it...">
+<meta property="og:url" content="https://asimcreative.github.io/startup-finance-skills/skill/cap-table-builder/">
+<meta property="og:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Startup Finance Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/startup-finance-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d3b2f'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/startup-finance-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Cap Table Builder","name":"Cap Table Builder","description":"Builds or cleans up a startup capitalisation table from the company's legal documents, showing every holder, share class, option, SAFE and note on a basic and a fully diluted basis, and reconciles it to the share register. Use when a founder asks \"how do I make a cap table\", \"who owns what percentage\", \"fully diluted ownership\", \"fix our cap table\", or needs an accurate cap table before a fundraise or option grant.","url":"https://asimcreative.github.io/startup-finance-skills/skill/cap-table-builder/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"cap table builder, startup, startup-finance, founders, runway, burn-rate","isPartOf":{"@type":"CreativeWork","name":"Startup Finance Skills","url":"https://asimcreative.github.io/startup-finance-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/startup-finance-skills/skill/cap-table-builder/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startup Finance Skills","item":"https://asimcreative.github.io/startup-finance-skills/"},{"@type":"ListItem","position":2,"name":"Cap Table Builder","item":"https://asimcreative.github.io/startup-finance-skills/skill/cap-table-builder/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Startup Finance Skills</a> / Cap Table Builder</nav>
+<h1>Cap Table Builder</h1>
+<p>Builds or cleans up a startup capitalisation table from the company's legal documents, showing every holder, share class, option, SAFE and note on a basic and a fully diluted basis, and reconciles it to the share register. Use when a founder asks &quot;how do I make a cap table&quot;, &quot;who owns what percentage&quot;, &quot;fully diluted ownership&quot;, &quot;fix our cap table&quot;, or needs an accurate cap table before a fundraise or option grant.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/startup-finance-skills/blob/main/skills/cap-table-builder/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and planning. They are not financial, legal, tax or investment advice. Rules on equity, employment, tax and securities differ by country and change over time; check official sources and confirm important decisions with a qualified lawyer, accountant or tax adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>A cap table lists who owns the company and who has the right to own part of it later. It is the document investors check most carefully, because an error here changes what they are buying. This skill builds the table from signed documents, not from memory, and makes the gap between &quot;issued today&quot; and &quot;fully diluted&quot; clear. The agent builds the spreadsheet and points out inconsistencies. The legal record is whatever the company's signed documents and official register say, and the company's lawyer is the one to fix it when they disagree.</p>
+<h2 id="documents-to-work-from">Documents to work from</h2>
+<p>Ask the founder for each of these, and build only from what is provided:</p>
+<ul><li>Incorporation documents and the share register or stock ledger.</li><li>Every share issue: founder shares, angel or investor share purchases, with dates, number of shares, class and price.</li><li>Founder vesting or restricted share agreements.</li><li>The option or equity incentive plan, the total pool approved, and every grant: holder, number, exercise price, grant date, vesting schedule, exercised, cancelled.</li><li>Every SAFE, convertible note and warrant, with amount, valuation cap, discount, interest and type.</li><li>Board and shareholder approvals for each of the above.</li></ul>
+<p>If a grant or issue was promised but not approved and signed, list it separately as &quot;promised, not documented&quot;. Do not include it as if it were real. These items are a common diligence problem and should go to the lawyer.</p>
+<h2 id="table-layout">Table layout</h2>
+<p>One row per holder per security. Columns:</p>
+<pre><code class="language-text">holder | security | class | issue date | shares or options | price | vesting | status</code></pre>
+<p>Then a summary by holder and by class:</p>
+<pre><code class="language-text">holder          common    preferred  options   basic %   fully diluted %
+founder A       4,000,000                      44.4%     40.0%
+founder B       4,000,000                      44.4%     40.0%
+angel investor             1,000,000            11.1%     10.0%
+employees (granted)                  600,000              6.0%
+pool (unallocated)                   400,000              4.0%
+total           8,000,000  1,000,000 1,000,000 100.0%    100.0%</code></pre>
+<p>These numbers are illustrative. Basic ownership uses only issued shares (9,000,000 here). Fully diluted adds all granted options and the unallocated pool (10,000,000 here).</p>
+<h2 id="fully-diluted-say-what-is-in-it">Fully diluted: say what is in it</h2>
+<p>&quot;Fully diluted&quot; is not used the same way by everyone. State which of these are included:</p>
+<ul><li>Issued shares of every class (always).</li><li>Options granted, vested and unvested.</li><li>The unallocated option pool. Investors usually include it.</li><li>Warrants.</li><li>SAFEs and convertible notes. These have no share count until they convert. Show them in a separate section with their terms, and show an &quot;as converted&quot; view only with a stated assumption for the conversion price. The SAFE conversion calculator covers this step.</li></ul>
+<p>Write the definition at the top of the sheet.</p>
+<h2 id="reconcile-before-trusting-it">Reconcile before trusting it</h2>
+<ul><li>Total shares in the table equal the total in the share register and match what is permitted under the company's charter documents.</li><li>Every option grant has a board approval and a grant agreement.</li><li>Options granted plus exercised plus available equal the approved pool, after cancellations return to the pool if the plan says so.</li><li>Founder vesting in the table matches the signed vesting agreements.</li><li>Share prices match the signed purchase agreements.</li></ul>
+<p>List every mismatch with the documents that disagree. Do not resolve a mismatch by picking the number that looks right.</p>
+<h2 id="keeping-it-current">Keeping it current</h2>
+<p>Add an event log tab: each issue, grant, exercise, transfer, cancellation and conversion with its date, document reference and approval. The summary should be calculated from the log, so the table can be rebuilt for any date. This matters during a round, when investors may ask for the cap table as of a specific date or before and after the closing.</p>
+<h2 id="errors-that-come-up-in-diligence">Errors that come up in diligence</h2>
+<ul><li>Shares or options promised by email to early staff or advisers but never formally granted.</li><li>Pools that were increased without a recorded approval.</li><li>Departed employees whose unvested options were not cancelled in the records.</li><li>SAFEs missing from the table because they &quot;are not shares yet&quot;.</li><li>Using a percentage instead of a share count when an agreement promises equity. Agreements should name a number of shares or options; percentages change with every round.</li><li>A spreadsheet that has been edited by several people with no change log.</li></ul>
+<h2 id="hand-off">Hand-off</h2>
+<p>Deliver the cap table with the definition of fully diluted, the event log, the reconciliation results and the list of items for the lawyer. Explain that cap table software or a law firm usually holds the official version, and that any change to ownership needs proper approvals and signed documents, which the agent cannot create on the founder's behalf. Taxes on equity also depend on the country and the holder; for tax questions the founder or holder should ask a qualified tax adviser.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/startup-finance-skills --skill cap-table-builder</code></pre><p>Or copy the <code>skills/cap-table-builder</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#documents-to-work-from">Documents to work from</a></li><li><a href="#table-layout">Table layout</a></li><li><a href="#fully-diluted-say-what-is-in-it">Fully diluted: say what is in it</a></li><li><a href="#reconcile-before-trusting-it">Reconcile before trusting it</a></li><li><a href="#keeping-it-current">Keeping it current</a></li><li><a href="#errors-that-come-up-in-diligence">Errors that come up in diligence</a></li><li><a href="#hand-off">Hand-off</a></li></ul></div>
+<div class="box"><h2>More Startup Finance Skills</h2><ul><li><a href="../board-finance-pack/">Board Finance Pack</a></li><li><a href="../burn-rate-breakdown/">Burn Rate Breakdown</a></li><li><a href="../cash-forecast-13-week/">13-Week Cash Forecast</a></li><li><a href="../dilution-round-modeler/">Dilution Round Modeler</a></li><li><a href="../due-diligence-data-room/">Due Diligence Data Room</a></li><li><a href="../fundraising-amount-planner/">Fundraising Amount Planner</a></li><li><a href="../investor-update-writer/">Investor Update Writer</a></li><li><a href="../operating-budget-builder/">Operating Budget Builder</a></li><li><a href="../option-pool-sizing/">Option Pool Sizing</a></li><li><a href="../pitch-deck-financials/">Pitch Deck Financials</a></li><li><a href="../runway-calculator/">Runway Calculator</a></li><li><a href="../runway-extension-plan/">Runway Extension Plan</a></li><li><a href="../saas-metrics-definitions/">SaaS Metrics Definitions</a></li><li><a href="../safe-conversion-calculator/">SAFE Conversion Calculator</a></li><li><a href="../term-sheet-explainer/">Term Sheet Explainer</a></li><li><a href="../unit-economics-check/">Unit Economics Check</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
