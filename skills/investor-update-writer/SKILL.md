@@ -1,10 +1,10 @@
 ---
 name: investor-update-writer
-description: Drafts a monthly or quarterly investor update with the same key numbers every time, honest highlights and lowlights, cash and runway, and specific asks, from the founder's data and notes. Use when a founder says "write our investor update", "monthly update to investors", "how to tell investors bad news", "shareholder update email", or wants a template that keeps investors informed between rounds.
+description: "Drafts a monthly or quarterly investor update email with the same key numbers every time, honest highlights and lowlights, cash and runway, and specific asks, from the founder's data and notes. The founder sends it. Use when a founder says \"write our investor update\", \"investor update template\", \"monthly update to investors\", \"how to tell investors bad news\", \"shareholder update email\", or wants a format that keeps investors informed between rounds."
 license: MIT
 ---
 
-# Investor Update Writer
+# Investor Update Email Writer
 
 A regular investor update keeps the people who have backed the company informed, makes the next fundraise easier and turns investors into a source of introductions and advice. The updates that work are short, use the same numbers each time and say plainly what went wrong. This skill drafts the update from the founder's data, in a fixed format the founder can reuse. The agent writes the draft only. The founder reviews it and sends it; the agent never emails investors or posts the update anywhere.
 
@@ -51,9 +51,11 @@ MRR                     41,000       38,500       +6.5%
 paying customers        132          126          +6
 net revenue retention   101%         99%          +2 pts
 net burn                72,000       70,000       +2,000
-cash at month end       910,000      982,000
-runway (months)         12           13
+cash at month end       910,000      982,000      -72,000
+runway (months)         12.6         14.0         -1.4
 ```
+
+Here runway is cash at month end divided by that month's net burn (910,000 / 72,000 = 12.6; 982,000 / 70,000 = 14.0). If the founder uses the month-by-month runway date instead, which is better when hires are planned, say so in the table and use the same method every update.
 
 Lowlight wording: "Two enterprise pilots slipped to next quarter because the customers' security reviews took longer than planned. We now start security paperwork in the first call. This pushes our revenue plan back about six weeks."
 

@@ -1,10 +1,10 @@
 ---
 name: unit-economics-check
-description: Calculates customer acquisition cost, contribution margin, lifetime value and CAC payback from the founder's own data, with clear definitions, cohort checks and the common ways these numbers get inflated. Use when someone asks "what is our CAC", "LTV to CAC ratio", "payback period", "do we make money per customer", "are our unit economics good", or prepares unit economics for investors.
+description: "Calculates customer acquisition cost, contribution margin, lifetime value and CAC payback from the founder's own data, with written definitions, a cohort check and the common ways these numbers get inflated. Use when someone asks \"what is our CAC\", \"how to calculate LTV\", \"LTV to CAC ratio\", \"CAC payback period\", \"do we make money per customer\", \"are our unit economics good\", or prepares unit economics for investors."
 license: MIT
 ---
 
-# Unit Economics Check
+# Unit Economics Check (CAC, LTV and Payback)
 
 Unit economics asks one question: does each new customer bring in more money than it cost to win and serve them, and how long does that take? The numbers are simple to compute and easy to flatter. This skill computes them from the founder's real data, states every definition, and points out where the result is weaker than it looks. It is analysis for the founder's own decisions, not a promise of future results.
 
@@ -49,7 +49,7 @@ If the founder had left out salaries, CAC would be 40,000 / 60 = 667 and payback
 - Many teams cap LTV at a fixed number of years, such as three or five, to avoid extreme values. Ask the founder which cap, if any, they want and state it.
 - Revenue expansion (customers upgrading) raises LTV, and discounts lower it. Use what customers actually pay.
 
-A widely quoted rule of thumb says LTV should be around three times CAC or more. Treat that as a convention, not a law. Payback in months is usually the more useful number for a cash-limited startup, because it says how long cash is tied up before each customer pays back.
+A widely quoted rule of thumb says LTV should be around three times CAC or more. Treat that as a convention, not a law, and do not present any benchmark band as current unless the founder gives a source they trust. Also check which LTV the ratio uses: one built on revenue instead of contribution, or with no cap on customer life, can make the ratio look several times better than it is. Payback in months is usually the more useful number for a cash-limited startup, because it says how long cash is tied up before each customer pays back.
 
 ## Cohort check
 

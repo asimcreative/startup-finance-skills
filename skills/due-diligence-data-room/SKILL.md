@@ -1,10 +1,10 @@
 ---
 name: due-diligence-data-room
-description: "Plans and organises a fundraising data room: the folder structure, which documents go in at each stage, a gap list, naming rules, access control and a question log, so investor due diligence runs quickly. Use when a founder asks \"what goes in a data room\", \"due diligence checklist\", \"investors asked for documents\", \"how to prepare for due diligence\", or needs to get company records in order before a round closes."
+description: "Plans and organizes a fundraising data room: numbered folders, which documents go in at each stage, a gap list, file naming rules, access control and a question log, so investor due diligence runs quickly. Use when a founder asks \"what goes in a data room\", \"data room checklist\", \"due diligence checklist for startups\", \"investors asked for documents\", \"how to prepare for due diligence\", or needs to get company records in order before a round closes."
 license: MIT
 ---
 
-# Due Diligence Data Room
+# Startup Due Diligence Data Room Checklist
 
 A data room is the shared folder where investors check that the company is what the deck says it is. Founders lose weeks here when documents are missing, unsigned or scattered across inboxes. This skill sets up the structure, finds the gaps early and keeps a log of what was shared with whom. The agent can draft the index and the gap list from what the founder provides. It must not upload, share or grant access to anything without the founder's explicit approval for each step.
 

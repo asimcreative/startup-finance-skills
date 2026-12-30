@@ -1,28 +1,85 @@
 {
   "name": "startup-finance-skills",
   "title": "Startup Finance Skills",
-  "headline": "founders who need a true runway date, clean metrics, a cap table that adds up and a raise they can explain",
-  "description": "Agent skills for founders: runway, burn, unit economics, cap tables",
-  "intro": "Startup Finance Skills is a free, open-source collection of 17 agent skills for founders who run the numbers of an early-stage company: runway and burn, cash forecasts, unit economics, budgets, fundraising documents, cap tables, SAFEs and term sheets. Each skill is a SKILL.md file that teaches an agent what to collect first, how to calculate step by step, the traps that make startup numbers wrong and what to check before anything reaches an investor or a board. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "headline": "founders who need runway, burn rate, cash flow forecasts, unit economics, cap tables, SAFEs and term sheets",
+  "description": "Startup finance agent skills: runway, burn rate, cap table, SAFE, CAC",
+  "intro": "Startup Finance Skills is a free, open-source collection of 17 agent skills for founders who run the numbers of an early-stage company: a runway calculator, burn rate, a 13-week cash flow forecast, SaaS metrics, CAC and LTV, an operating budget, cap tables, SAFE conversion, dilution, term sheets, investor updates and board packs. Each skill is a SKILL.md file that teaches an agent what to collect first, how to calculate step by step with worked examples, the traps that make startup numbers wrong and what to check before anything reaches an investor or a board. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
   "audience": "For founders, early finance hires and operators at startups who do not yet have a full finance team, and for advisers who help them. You get skills that build runway month by month from real bank data, define metrics once so every report agrees, size a raise from milestones, model dilution and SAFE conversion before signing, keep a cap table that matches the legal record, and write investor updates and board packs people can act on. The agent calculates, drafts and explains; it never moves money, sends documents or signs anything for you.",
   "notice": "These skills are for education and planning. They are not financial, legal, tax or investment advice. Rules on equity, employment, tax and securities differ by country and change over time; check official sources and confirm important decisions with a qualified lawyer, accountant or tax adviser.",
   "accent": "#1d3b2f",
   "category": "productivity",
-  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "startup", "startup-finance", "founders", "runway", "burn-rate", "unit-economics", "cap-table", "fundraising", "venture-capital", "safe-notes", "term-sheet", "saas-metrics", "financial-planning", "investor-updates"],
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "startup",
+    "startup-finance",
+    "founders",
+    "runway",
+    "burn-rate",
+    "cash-flow-forecast",
+    "unit-economics",
+    "cap-table",
+    "fundraising",
+    "venture-capital",
+    "safe-notes",
+    "term-sheet",
+    "saas-metrics",
+    "financial-modeling",
+    "investor-updates"
+  ],
   "tryFirst": [
-    { "problem": "When do we actually run out of money?", "skill": "runway-calculator" },
-    { "problem": "How much should we raise in this round, and when should we start?", "skill": "fundraising-amount-planner" },
-    { "problem": "We have three SAFEs. How much of the company have we already sold?", "skill": "safe-conversion-calculator" },
-    { "problem": "An investor sent a term sheet and I do not understand the liquidation preference.", "skill": "term-sheet-explainer" },
-    { "problem": "Our CAC and LTV numbers look great, but I am not sure they are right.", "skill": "unit-economics-check" },
-    { "problem": "We need to cut burn and do not know where to start.", "skill": "runway-extension-plan" }
+    {
+      "problem": "When do we actually run out of money?",
+      "skill": "runway-calculator"
+    },
+    {
+      "problem": "Can we make payroll in the next few weeks?",
+      "skill": "cash-forecast-13-week"
+    },
+    {
+      "problem": "How much should we raise in this round, and when should we start?",
+      "skill": "fundraising-amount-planner"
+    },
+    {
+      "problem": "We have three SAFEs. How much of the company have we already sold?",
+      "skill": "safe-conversion-calculator"
+    },
+    {
+      "problem": "An investor sent a term sheet and I do not understand the liquidation preference.",
+      "skill": "term-sheet-explainer"
+    },
+    {
+      "problem": "Our CAC and LTV numbers look great, but I am not sure they are right.",
+      "skill": "unit-economics-check"
+    }
   ],
   "faq": [
-    { "q": "How do you calculate startup runway?", "a": "Take cash you can actually use (bank balance minus money you must hold or refund) and project it month by month with planned costs and contracted revenue, then find the month it drops below the minimum balance you want to keep. Dividing cash by last month's burn is a quick check, but it hides hires, annual bills and late payments." },
-    { "q": "What is the difference between gross burn and net burn?", "a": "Gross burn is all the operating cash a company pays out in a month. Net burn is gross burn minus cash received from customers and other operating income. Fundraising proceeds and loans are financing, so they are not subtracted." },
-    { "q": "What is the difference between pre-money and post-money valuation?", "a": "Pre-money is the value agreed for the company before the new investment; post-money is pre-money plus the new money. A new investor's ownership is their investment divided by the post-money valuation, as long as the option pool and any conversions are counted inside the pre-money." },
-    { "q": "How does a SAFE convert into shares?", "a": "At a priced round, a SAFE usually converts at the lower of a price set by its valuation cap and a price set by its discount to the round price. The exact share count depends on whether the cap is pre-money or post-money and on how the document defines the company's capitalisation, so read the signed document." },
-    { "q": "What does a 1x non-participating liquidation preference mean?", "a": "When the company is sold, the investor can take either the amount they invested or their percentage of the sale as if they held common shares, whichever is larger, but not both. Participating preferred takes its money back and then also shares in what is left." },
-    { "q": "How big should an option pool be?", "a": "Size it from the hires you plan before the next round, with a grant range for each level and a reserve, rather than from a fixed percentage. A pool larger than the plan needs dilutes founders for hires that may never happen, especially when it is added inside the pre-money." }
+    {
+      "q": "How do you calculate startup runway?",
+      "a": "Take cash you can actually use (bank balance minus money you must hold or refund) and project it month by month with planned costs and contracted revenue, then find the month it drops below the minimum balance you want to keep. Dividing cash by average monthly net burn is a quick check, but it hides new hires, annual bills and late payments."
+    },
+    {
+      "q": "What is the difference between gross burn and net burn?",
+      "a": "Gross burn is all the operating cash a company pays out in a month. Net burn is gross burn minus cash received from customers and other operating income. Money from fundraising and loans is financing, so it is not subtracted."
+    },
+    {
+      "q": "What is the difference between pre-money and post-money valuation?",
+      "a": "Pre-money is the value agreed for the company before the new investment; post-money is pre-money plus the new money. A new investor owns their investment divided by the post-money valuation, as long as the option pool increase and any SAFE conversions are counted inside the pre-money."
+    },
+    {
+      "q": "How does a SAFE convert into shares?",
+      "a": "At a priced round, a SAFE usually converts at whichever price gives the holder more shares: the price set by its valuation cap or the round price less its discount. The share count depends on whether the cap is pre-money or post-money and on how the signed document defines the company capitalization, so always work from the document itself."
+    },
+    {
+      "q": "What does a 1x non-participating liquidation preference mean?",
+      "a": "When the company is sold, the investor takes either the amount they invested or their percentage of the sale as if they held common shares, whichever is larger, but not both. Participating preferred takes its money back and then also shares in what is left."
+    },
+    {
+      "q": "What is a 13-week cash flow forecast?",
+      "a": "It is a week-by-week view of the bank balance for the next quarter, built from named customer receipts and payments on their real due dates. It shows a cash shortfall in a specific week, such as a payroll date, that a monthly runway model averages away."
+    }
   ]
 }

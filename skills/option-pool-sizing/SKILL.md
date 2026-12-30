@@ -1,10 +1,10 @@
 ---
 name: option-pool-sizing
-description: Sizes an employee option pool from the actual hiring plan rather than a rule of thumb, drafts a grant framework by role level, and explains vesting, cliffs, exercise price and what an option grant is worth in plain words for employees. Use when a founder asks "how big should our option pool be", "how many options to give an engineer", "explain vesting and cliff", "equity offer for an early hire", or an investor asks for a pool top-up.
+description: "Sizes an employee stock option pool from the real hiring plan instead of a rule of thumb, drafts a grant framework by role level, and explains vesting, cliffs, exercise price and what an option grant could be worth in plain words. Use when a founder asks \"how big should our option pool be\", \"how much equity to give an early employee\", \"how many options for an engineer\", \"explain vesting and cliff\", \"equity offer letter\", or an investor asks for a pool top-up."
 license: MIT
 ---
 
-# Option Pool Sizing
+# Employee Option Pool Sizing and Equity Grants
 
 The option pool is the slice of the company set aside for future employees and advisers. Investors often ask for a larger pool before their money comes in, which dilutes the founders. A pool sized from the real hiring plan is easier to defend in that negotiation and avoids giving away more than needed. This skill sizes the pool from the plan, sets up a consistent way to decide grants, and helps the founder explain an offer to a candidate honestly. Equity plans are legal documents with tax effects that vary by country; the founder needs a lawyer to set up the plan and a tax adviser for the local rules.
 

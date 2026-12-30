@@ -1,10 +1,10 @@
 ---
 name: term-sheet-explainer
-description: Explains a venture term sheet clause by clause in plain words (valuation, liquidation preference, participation, anti-dilution, board seats, protective provisions, vesting, pro rata), models what each one means in money at different exit values, and lists questions for the founder's lawyer. Use when a founder says "explain this term sheet", "what does 1x non-participating mean", "is this term sheet fair", "liquidation preference example", or is comparing offers.
+description: "Explains a venture capital term sheet clause by clause in plain words (valuation, liquidation preference, participation, anti-dilution, board seats, protective provisions, vesting, pro rata), models the payout at different exit values and lists questions for the founder's lawyer. Use when a founder says \"explain this term sheet\", \"what does 1x non-participating mean\", \"liquidation preference example\", \"weighted average anti-dilution\", \"is this term sheet fair\", or is comparing offers."
 license: MIT
 ---
 
-# Term Sheet Explainer
+# Venture Term Sheet Explainer
 
 A term sheet sets the economics and the control of a round before the long legal documents are written. Most of it is standard, a few clauses decide who gets paid what when the company is sold, and a few decide who controls key decisions. This skill reads the founder's term sheet, explains each clause in plain words, shows the money effect with an exit table, and prepares questions for their lawyer. It does not tell the founder to sign or reject, and it is not legal advice. Only a qualified lawyer in the company's jurisdiction can advise on the documents.
 
@@ -26,7 +26,16 @@ A term sheet sets the economics and the control of a round before the long legal
 - *Participating*: the holder takes its preference and then also shares in what is left. Sometimes there is a cap on the total.
 - *Seniority*: whether new preferred is paid before earlier preferred (senior), or alongside it (pari passu).
 
-**3. Anti-dilution.** What happens to the investor's conversion price if a later round is priced lower. Broad-based weighted average adjusts by a formula that takes the size of the new round into account; full ratchet resets the price to the new lower price and is much harsher on founders. Read which one and how the share base is defined.
+**3. Anti-dilution.** What happens to the investor's conversion price if a later round is priced lower. Broad-based weighted average adjusts by a formula that takes the size of the new round into account; full ratchet resets the price to the new lower price and is much harsher on founders. Read which one and how the share base is defined. A common form of the weighted average formula, shown here to explain the idea (the term sheet and charter wording control):
+
+```text
+new conversion price = old price x (A + B) / (A + C)
+A = shares counted as outstanding before the new issue (broad-based counts options and the pool too)
+B = shares the new money would buy at the old price
+C = shares actually issued in the new round
+```
+
+Hypothetical: old price 1.00, A = 10,000,000, a down round raises 1,000,000 at 0.50. B = 1,000,000 / 1.00 = 1,000,000 and C = 1,000,000 / 0.50 = 2,000,000, so the new conversion price is 1.00 x 11,000,000 / 12,000,000 = about 0.917. Under full ratchet it would drop to 0.50. A narrow-based version uses a smaller A, which gives a lower price and more extra shares to the investor. Also check what is excluded from triggering it, such as option grants under the approved pool.
 
 **4. Control.** Board composition and who appoints each seat; protective provisions (actions that need investor approval, such as new share classes, sale of the company, taking on debt); drag-along rights.
 

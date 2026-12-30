@@ -1,10 +1,10 @@
 ---
 name: pitch-deck-financials
-description: Prepares the financial and traction slides of a startup pitch deck (traction chart, key metrics, revenue projection, the ask and use of funds) so every number is defined, sourced from the founder's data and consistent with the model behind it. Use when a founder asks "what financials go in a pitch deck", "help with my traction slide", "revenue projections for investors", "use of funds slide", or wants the numbers in the deck checked before sending.
+description: "Prepares the financial and traction slides of a startup pitch deck (traction chart, key metrics, revenue projection, the ask and use of funds) so every number is defined, sourced from the founder's data and consistent with the model behind it. Use when a founder asks \"what financials go in a pitch deck\", \"traction slide\", \"financial projections for investors\", \"use of funds slide\", \"how to show growth rate\", or wants the numbers in the deck checked before sending."
 license: MIT
 ---
 
-# Pitch Deck Financials
+# Pitch Deck Financials and Traction Slides
 
 Investors read the numbers in a deck quickly and then test them in the meeting. A slide that mixes definitions, rounds generously or shows a projection with no basis costs trust that the rest of the deck cannot win back. This skill turns the founder's real data into a small set of clear slides and checks that every figure would survive a question. The agent drafts slide content and charts. It never sends the deck to anyone.
 

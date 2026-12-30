@@ -1,10 +1,10 @@
 ---
 name: cash-forecast-13-week
-description: Builds a rolling 13-week cash forecast by week, from opening bank balance, expected receipts by customer and payments by due date, then compares it with actuals each week. Use when cash is tight, when a founder says "can we make payroll", "weekly cash forecast", "13 week cash flow", "will we have enough cash next month", or a lender or board asks for a short-term cash view.
+description: "Builds a rolling 13-week cash flow forecast by week, from the opening bank balance, receipts by customer based on how they really pay and payments by due date, then compares it with actuals every week. Use when cash is tight or a founder says \"13 week cash flow forecast\", \"weekly cash forecast template\", \"can we make payroll\", \"will we have enough cash next month\", \"short-term cash flow\", or a lender or board asks for a weekly cash view."
 license: MIT
 ---
 
-# 13-Week Cash Forecast
+# 13-Week Cash Flow Forecast
 
 A monthly runway model answers "how long do we have". A 13-week forecast answers "what is in the bank every Friday for the next quarter". It is the tool for tight months, because a company can be fine on a monthly average and still miss a payroll date in week 3. This skill builds the forecast in weeks, from real due dates, and keeps it honest by comparing it with what actually happened. The agent builds the sheet. It does not pay, delay or chase anything without the founder saying so.
 

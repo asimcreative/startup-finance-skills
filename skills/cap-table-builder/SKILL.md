@@ -1,10 +1,10 @@
 ---
 name: cap-table-builder
-description: Builds or cleans up a startup capitalisation table from the company's legal documents, showing every holder, share class, option, SAFE and note on a basic and a fully diluted basis, and reconciles it to the share register. Use when a founder asks "how do I make a cap table", "who owns what percentage", "fully diluted ownership", "fix our cap table", or needs an accurate cap table before a fundraise or option grant.
+description: "Builds or cleans up a startup capitalization table from the signed legal documents: every holder, share class, option grant, SAFE, note and warrant on a basic and a fully diluted basis, with an event log and a check against the share register. Use when a founder asks \"how do I make a cap table\", \"cap table template\", \"who owns what percentage\", \"fully diluted vs basic ownership\", \"fix our cap table\", or needs an accurate cap table before a fundraise, an option grant or due diligence."
 license: MIT
 ---
 
-# Cap Table Builder
+# Startup Cap Table Builder
 
 A cap table lists who owns the company and who has the right to own part of it later. It is the document investors check most carefully, because an error here changes what they are buying. This skill builds the table from signed documents, not from memory, and makes the gap between "issued today" and "fully diluted" clear. The agent builds the spreadsheet and points out inconsistencies. The legal record is whatever the company's signed documents and official register say, and the company's lawyer is the one to fix it when they disagree.
 
@@ -41,7 +41,7 @@ pool (unallocated)                   400,000              4.0%
 total           8,000,000  1,000,000 1,000,000 100.0%    100.0%
 ```
 
-These numbers are illustrative. Basic ownership uses only issued shares (9,000,000 here). Fully diluted adds all granted options and the unallocated pool (10,000,000 here).
+These numbers are illustrative. Basic ownership uses only issued shares (9,000,000 here, so each founder has 4,000,000 / 9,000,000 = 44.4%). Fully diluted adds all granted options and the unallocated pool (10,000,000 here, so each founder has 40.0%). Rounded percentages may not add to exactly 100.0%; check the share counts, not the percentages.
 
 ## Fully diluted: say what is in it
 
@@ -59,7 +59,7 @@ Write the definition at the top of the sheet.
 
 - Total shares in the table equal the total in the share register and match what is permitted under the company's charter documents.
 - Every option grant has a board approval and a grant agreement.
-- Options granted plus exercised plus available equal the approved pool, after cancellations return to the pool if the plan says so.
+- Options outstanding (granted, not yet exercised, cancelled or expired) plus options exercised plus options still available equal the total pool the board and shareholders approved. Cancelled and expired options go back into "available" only if the plan says so.
 - Founder vesting in the table matches the signed vesting agreements.
 - Share prices match the signed purchase agreements.
 

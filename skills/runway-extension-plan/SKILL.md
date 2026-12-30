@@ -1,10 +1,10 @@
 ---
 name: runway-extension-plan
-description: "Builds a plan to extend runway when cash is short: ranks every cost and revenue lever by cash saved, speed and harm, models the new runway date, and sets triggers for deeper action, without the agent cutting anything itself. Use when a founder says \"we need to cut burn\", \"extend our runway\", \"we are running out of money\", \"default dead\", \"cost cutting plan\", or a raise is taking longer than planned."
+description: "Builds a plan to extend runway when cash is short: ranks every cost and revenue lever by cash saved, speed and harm, models the new runway date with one-off costs included, and sets triggers for deeper action. The agent proposes; the founder decides and acts. Use when a founder says \"we need to cut burn\", \"how to extend runway\", \"we are running out of money\", \"default dead\", \"cost cutting plan for a startup\", or a raise is taking longer than planned."
 license: MIT
 ---
 
-# Runway Extension Plan
+# Runway Extension and Burn Reduction Plan
 
 When runway is short, founders tend to make many small cuts that save little, or put off the hard decision until the options have narrowed. A good plan does the opposite: it finds the few levers that move the runway date the most, decides them once, and sets clear triggers for what happens next. This skill turns the founder's cost and revenue data into ranked options and a modelled new runway. Every action belongs to the founder. The agent never cancels contracts, contacts staff, customers or suppliers, or changes payments.
 
