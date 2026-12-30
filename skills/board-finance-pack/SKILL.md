@@ -1,10 +1,10 @@
 ---
 name: board-finance-pack
-description: "Prepares the finance section of a startup board meeting: budget versus actual with variance explanations, cash and runway, key metrics, forecast changes and the decisions the board is asked to make. Use when a founder asks \"what finance slides for the board meeting\", \"budget vs actual report\", \"board deck financials\", \"variance analysis\", or needs to present the numbers to directors and investors on a quarterly or monthly cycle."
+description: "Prepares the finance section of a startup board meeting: a summary page, budget versus actual with variance explanations, cash and runway, key metrics, a forecast update and one page per decision the board must approve. Use when a founder asks \"what financials go in a board deck\", \"budget vs actual report\", \"how to explain a variance to the board\", \"board meeting finance slides\", \"quarterly board pack template\", or has to present the numbers to directors and investors."
 license: MIT
 ---
 
-# Board Finance Pack
+# Board Meeting Finance Pack and Budget vs Actual Report
 
 The finance part of a board meeting should let directors understand the company's position in a few minutes and spend the meeting on decisions. Packs that fail usually show too many numbers with no story, or new numbers that cannot be compared with last time. This skill builds a short, repeatable pack from the books and the budget, explains what changed and why, and ends with what the board needs to decide. The agent prepares the material; the founder or finance lead presents and sends it.
 
@@ -37,7 +37,7 @@ other opex       25,000   24,000    1,000     4.0%
 net burn         115,000  123,000  -8,000    -7.0%
 ```
 
-Hypothetical figures. Sign convention here: positive variance is good for the company. Write the convention on the page, because boards mix them up.
+Hypothetical figures. Here net burn is operating costs (people, marketing, other) minus gross margin, taken from the books, so it is an accounting figure: 205,000 - 90,000 = 115,000 budget and 203,000 - 80,000 = 123,000 actual. If the pack also shows cash burn from the bank, label which is which, because they differ by timing items such as prepayments and late customer payments. Sign convention here: positive variance is good for the company. Write the convention on the page, because boards mix them up.
 
 Explain each variance above a threshold the founder sets, and say whether it is timing or permanent:
 

@@ -1,10 +1,10 @@
 ---
 name: runway-calculator
-description: Works out how many months of cash a startup has left from real bank balances and a month-by-month burn, not one average, and finds the date cash hits the minimum the founder will accept. Use when a founder asks "how much runway do we have", "when do we run out of money", "months of cash left", "are we default alive", or wants runway before a hire, a price change or a fundraise.
+description: "Works out how many months of cash a startup has left from real bank balances and a month-by-month cash plan, not one average, and finds the month cash falls below the minimum the founder will accept. Use when a founder asks \"how much runway do we have\", \"how to calculate runway\", \"when do we run out of money\", \"months of cash left\", \"are we default alive\", or wants to see runway before a hire, a price change or a fundraise."
 license: MIT
 ---
 
-# Runway Calculator
+# Startup Runway Calculator
 
 Runway is the number of months until the company's cash falls below the level it needs to keep operating. Founders often get it wrong in two ways: they divide cash by last month's burn, which hides growth in costs, or they count money that is promised but not in the bank. This skill builds runway month by month from cash that is actually available, and states the date in plain words. The agent calculates and explains. It does not move money or change any account.
 
@@ -28,8 +28,9 @@ available_cash   = bank cash - restricted cash
 simple_runway    = available_cash / average net burn of the last 3 months
 
 month-by-month:
-  opening_cash(m+1) = opening_cash(m) + cash_in(m) - cash_out(m)
-  runway_end        = first month where opening_cash < cash_floor
+  closing_cash(m)   = opening_cash(m) + cash_in(m) - cash_out(m)
+  opening_cash(m+1) = closing_cash(m)
+  runway_end        = first month where closing_cash < cash_floor
 ```
 
 The simple number is what people quote. The month-by-month number is the one to plan with, because it includes the hire starting in month 3, the annual renewal in month 7 and the revenue that is contracted but not yet paid.
@@ -47,7 +48,7 @@ Never put the proceeds of a fundraise in the base case until the money is in the
 
 The figures are invented to show the method.
 
-Available cash is 600,000 after setting aside 40,000 of customer prepayments that are refundable. Net burn for the last three months was 45,000, 50,000 and 55,000, so the simple runway is 600,000 / 50,000 = 12 months.
+Available cash is 600,000 after setting aside 40,000 of customer prepayments that are refundable. Net burn for the last three months was 45,000, 50,000 and 55,000, so the simple runway is 600,000 / 50,000 = 12 months. Note that burn is already rising: the latest month alone gives 600,000 / 55,000 = about 10.9 months.
 
 Now month by month. Two engineers start in month 2 at a combined fully loaded cost of 22,000 a month. An annual software bill of 30,000 falls in month 6. Contracted revenue adds 5,000 a month from month 4. Starting burn is 55,000.
 
@@ -63,7 +64,7 @@ month  cash_out  cash_in  closing_cash
 8      77,000    5,000    1,000
 ```
 
-With a floor of 150,000, the company crosses it during month 6, not month 12. That is the date to tell the founder. Show the table, then say it in a sentence: "At current plans, cash drops below your 150,000 floor in month 6, about half the simple estimate."
+With a floor of 150,000, closing cash first falls below it at the end of month 6 (145,000), not month 12. With no floor at all, cash is almost gone at the end of month 8 (1,000 left). That is the date to tell the founder. Show the table, then say it in a sentence: "At current plans, cash drops below your 150,000 floor in month 6, about half the simple estimate."
 
 ## Default alive or default dead
 

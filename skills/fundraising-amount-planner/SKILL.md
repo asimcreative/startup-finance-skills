@@ -1,10 +1,10 @@
 ---
 name: fundraising-amount-planner
-description: Works out how much a startup should raise by tying the amount to milestones, the cost to reach them, a time buffer and the dilution the founders accept, then checks the plan against the current runway. Use when a founder asks "how much should we raise", "how much money do we need", "what milestones should this round fund", "when should we start fundraising", or is preparing the ask for a seed or Series A round.
+description: "Works out how much a startup should raise by tying the amount to milestones, the month-by-month cost to reach them, a time buffer and the time the next raise takes, then checks dilution and the latest date to start raising. Use when a founder asks \"how much should we raise\", \"how much money do we need for seed\", \"how many months of runway should a round give\", \"use of funds\", \"when should we start fundraising\", or is preparing the ask for a seed or Series A round."
 license: MIT
 ---
 
-# Fundraising Amount Planner
+# Fundraising Amount Planner (How Much to Raise)
 
 "How much should we raise?" has a better answer than a round number. The amount should pay for reaching specific milestones that make the company worth more at the next step, plus a buffer for things taking longer than planned. Too little, and the company is fundraising again before it has progress to show. Too much, and the founders give away more of the company than they needed to. This skill builds the ask from the plan. It does not judge whether investors will agree, and it is not investment or legal advice.
 
@@ -32,9 +32,9 @@ Use the monthly burn from the budget model, not today's burn times the number of
 
 ## Worked example
 
-All numbers are invented. The milestone is a recurring revenue level the founder believes the next round needs, reached in 18 months according to the plan. Past milestones took about 25% longer than planned, so the founder picks a 4-month buffer. The founder expects the next raise to need 4 months. Months to fund: 18 + 4 + 4 = 26.
+All numbers are invented. The milestone is a recurring revenue level the founder believes the next round needs, reached in 18 months according to the plan. Past milestones took about 20% longer than planned, which on an 18-month plan is about 3.6 months, so the founder rounds up to a 4-month buffer. The founder expects the next raise to need 4 months. Months to fund: 18 + 4 + 4 = 26.
 
-The budget shows net burn rising from 60,000 to 140,000 a month over that period, totalling 2,600,000 across the 26 months. Cash in the bank at close is expected to be 300,000. The founder wants to end with a floor of 200,000.
+The budget shows net burn rising steadily from 60,000 to 140,000 a month over that period. With a straight-line rise the average month is (60,000 + 140,000) / 2 = 100,000, so the total is 100,000 x 26 = 2,600,000. In a real model, sum the 26 monthly figures from the budget instead of averaging. Cash in the bank at close is expected to be 300,000. The founder wants to end with a floor of 200,000.
 
 ```text
 cash_needed   2,600,000
@@ -68,7 +68,7 @@ Split the target amount into a few categories that match the budget: product and
 - Choosing the amount from what other companies raised. Their burn and milestones are different.
 - Leaving out the time to raise the next round. Money must last until the next round closes, not until it starts.
 - Assuming the round closes on a set date. Plan with the founder's realistic date, and show what happens if it slips.
-- Forgetting fundraising costs: legal fees and the founder's time away from the business.
+- Forgetting fundraising costs: legal fees for both the company and, often, the lead investor, which the term sheet may ask the company to pay, and the founder's time away from the business. Put the legal estimate the founder's lawyer gives into cash_needed.
 - Treating the valuation as fixed before talking to investors. Use a range.
 
 ## What the founder receives

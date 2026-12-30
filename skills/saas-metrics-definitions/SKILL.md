@@ -1,10 +1,10 @@
 ---
 name: saas-metrics-definitions
-description: Sets clear, written definitions for subscription metrics (MRR, ARR, logo churn, revenue churn, net revenue retention, gross revenue retention, burn multiple) and calculates them from a customer list so the same number comes out every month. Use when a founder asks "how do I calculate MRR", "what is net revenue retention", "ARR vs revenue", "churn rate formula", or when two reports show different numbers for the same metric.
+description: "Writes clear definitions for subscription metrics (MRR, ARR, logo churn, revenue churn, net revenue retention, gross revenue retention, burn multiple) and calculates them from a customer-level list, so the same number comes out every month. Use when a founder asks \"how do I calculate MRR\", \"ARR vs revenue\", \"churn rate formula\", \"what is net revenue retention\", \"NRR vs GRR\", \"MRR bridge\", or when two reports show different numbers for the same metric."
 license: MIT
 ---
 
-# SaaS Metrics Definitions
+# SaaS Metrics Definitions (MRR, ARR, Churn, NRR)
 
 Subscription metrics only help if everyone means the same thing by them. Teams often count trials, one-off fees or annual prepayments in different ways, then wonder why the dashboard, the investor update and the accountant disagree. This skill writes a short metrics glossary for the company, then calculates each metric from a customer-level list using that glossary. Once the founder agrees the definitions, they stay fixed, and any later change is noted with its date.
 

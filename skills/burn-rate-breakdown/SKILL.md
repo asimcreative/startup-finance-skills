@@ -1,10 +1,10 @@
 ---
 name: burn-rate-breakdown
-description: Calculates gross and net burn from bank exports or books, sorts spending into clear categories, separates one-off items from the run rate, and shows which costs drive the burn. Use when a founder asks "what is our burn rate", "gross vs net burn", "where is the money going", "why did burn jump this month", or needs a burn number for a board meeting, an investor or a runway plan.
+description: "Calculates gross burn, net burn and run-rate burn from bank exports or the books, sorts spending into a few clear categories, separates one-off items and shows which costs really drive the burn. Use when a founder asks \"what is our burn rate\", \"how to calculate burn rate\", \"gross burn vs net burn\", \"monthly burn rate formula\", \"where is the money going\", \"why did burn jump this month\", or needs one defensible burn number for a board, an investor or a runway plan."
 license: MIT
 ---
 
-# Burn Rate Breakdown
+# Startup Burn Rate Breakdown (Gross and Net Burn)
 
 Burn rate is how fast a company spends its cash. Investors and boards ask for it constantly, and founders give different numbers depending on which month they look at and what they count. This skill produces one defensible number with its definition written next to it, and a breakdown that shows what the money is spent on. The agent reads the data the founder provides and never edits the books or the bank records.
 

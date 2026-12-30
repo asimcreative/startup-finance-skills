@@ -1,10 +1,10 @@
 ---
 name: operating-budget-builder
-description: Builds a 12 to 18 month operating budget for an early-stage company from a headcount plan, fully loaded salary costs, revenue drivers and non-people spending, and links it to cash and runway. Use when a founder says "help me build a budget", "hiring plan", "how many people can we afford", "annual plan for the board", "fully loaded cost of an employee", or needs a plan after a raise.
+description: "Builds a 12 to 18 month operating budget for an early-stage company from a headcount plan, fully loaded employee costs, revenue drivers and non-people spending, and links it to cash and runway with a cautious scenario. Use when a founder says \"help me build a startup budget\", \"hiring plan\", \"how many people can we afford\", \"annual plan for the board\", \"fully loaded cost of an employee\", \"budget template after fundraising\", or needs a plan after a raise."
 license: MIT
 ---
 
-# Operating Budget Builder
+# Startup Operating Budget and Hiring Plan
 
 An early-stage budget is mostly a hiring plan with a few other lines around it. The goal is not a precise forecast. It is a plan the founder believes, which shows when cash runs low and which decisions change that. This skill builds the budget from the drivers up, so the founder can change a start date or a price and see the effect at once. The agent builds and explains the model; the founder owns every assumption.
 

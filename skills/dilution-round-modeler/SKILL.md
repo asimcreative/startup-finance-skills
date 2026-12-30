@@ -1,10 +1,10 @@
 ---
 name: dilution-round-modeler
-description: "Models a priced equity round step by step: pre-money and post-money valuation, price per share, new shares issued, the option pool increase and who it dilutes, SAFE conversion and the before-and-after cap table. Use when a founder asks \"how much dilution will this round cause\", \"pre-money vs post-money\", \"what is the price per share\", \"option pool shuffle\", \"how much will I own after the seed\", or compares term sheets by ownership."
+description: "Models a priced equity round step by step: pre-money and post-money valuation, price per share, new shares, the option pool increase and who pays for it, SAFE conversion and the before-and-after cap table. Use when a founder asks \"how much dilution will this round cause\", \"how to calculate dilution\", \"pre-money vs post-money valuation\", \"price per share formula\", \"option pool shuffle\", \"how much will I own after the seed round\", or compares term sheets by ownership."
 license: MIT
 ---
 
-# Dilution Round Modeler
+# Funding Round Dilution Calculator
 
 Every priced round answers the same arithmetic: how many new shares are created, at what price, and what share of the company each holder has afterwards. The confusing parts are where the option pool increase sits and how earlier SAFEs or notes convert, because both change the founders' ownership more than the headline valuation suggests. This skill walks through the model in a fixed order and shows the before-and-after table. It is a planning tool; the binding numbers come from the signed documents and the lawyers' closing cap table.
 
@@ -21,6 +21,8 @@ Every priced round answers the same arithmetic: how many new shares are created,
 ```text
 post-money valuation = pre-money valuation + new money
 price per share      = pre-money valuation / pre-money fully diluted shares
+                       (this share count includes the pool increase and converting
+                        SAFEs or notes whenever the term sheet puts them in the pre-money)
 new investor shares  = new money / price per share
 investor ownership   = new money / post-money valuation
 ```

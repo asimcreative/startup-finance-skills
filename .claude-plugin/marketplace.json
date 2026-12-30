@@ -1,6 +1,6 @@
 {
   "name": "startup-finance-skills",
-  "description": "Founders who need a true runway date, clean metrics, a cap table that adds up and a raise they can explain. 17 skills.",
+  "description": "Founders who need runway, burn rate, cash flow forecasts, unit economics, cap tables, SAFEs and term sheets. 17 skills.",
   "owner": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -9,7 +9,7 @@
     {
       "name": "startup-finance-skills",
       "source": "./",
-      "description": "Founders who need a true runway date, clean metrics, a cap table that adds up and a raise they can explain. 17 skills.",
+      "description": "Founders who need runway, burn rate, cash flow forecasts, unit economics, cap tables, SAFEs and term sheets. 17 skills.",
       "category": "productivity"
     }
   ]
