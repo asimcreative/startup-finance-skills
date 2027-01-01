@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/startup-finance-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills are for education and planning. They are not financial, legal, tax or investment advice. Rules on equity, employment, tax and securities differ by country and change over time; check official sources and confirm important decisions with a qualified lawyer, accountant or tax adviser.
 
 ## Install
